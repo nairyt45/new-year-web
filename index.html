@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy New Year 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Fireworks Canvas -->
+<canvas id="fireworks"></canvas>
+
+<!-- Main Content -->
+<div class="container">
+    <h1 id="newYearText">🎆 Happy New Year 🎆</h1>
+
+    <div class="name-box">
+        <input type="text" id="nameInput" placeholder="Enter Your Name">
+        <button onclick="showName()">Celebrate 🎉</button>
+    </div>
+
+    <h2 id="displayName"></h2>
+
+    <!-- Countdown -->
+    <div class="countdown">
+        <div><span id="days">00</span>Days</div>
+        <div><span id="hours">00</span>Hours</div>
+        <div><span id="minutes">00</span>Minutes</div>
+        <div><span id="seconds">00</span>Seconds</div>
+    </div>
+</div>
+
+<!-- Surprise Popup -->
+<div id="popup">
+    🎁 Surprise! <br>
+    May Your Year Be Full of Success & Happiness ✨
+    <br><br>
+    <button onclick="closePopup()">Close</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

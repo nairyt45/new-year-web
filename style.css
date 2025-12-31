@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle, #1a0033, #000);
+    color: white;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Fireworks Canvas */
+#fireworks {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+/* Main Content */
+.container {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+h1 {
+    font-size: 3rem;
+    color: gold;
+    text-shadow: 0 0 20px #ffcc00;
+}
+
+.name-box {
+    margin-top: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 220px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(45deg, gold, orange);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#displayName {
+    margin-top: 20px;
+    font-size: 2rem;
+    color: #ff66ff;
+}
+
+/* Countdown */
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.countdown div {
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.countdown span {
+    font-size: 2rem;
+    color: gold;
+}
+
+/* Popup */
+#popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    background: linear-gradient(135deg, purple, black);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    z-index: 10;
+    transition: 0.5s;
+}
+
+#popup button {
+    margin-top: 15px;
+}
